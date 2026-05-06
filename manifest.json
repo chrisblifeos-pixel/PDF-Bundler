@@ -1,0 +1,10 @@
+{
+	"id": "pdf-bundler-for-ai",
+	"name": "PDF Bundler for AI",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Bundle notes into a single PDF for AI ingestion. Supports vault-wide, folder, or link-graph scopes with forward/backlink traversal.",
+	"author": "Chris",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
